@@ -1,0 +1,11 @@
+beautifulsoup4
+Pillow
+PyAutoGUI
+PyAudio
+pywin32
+pyttsx3
+pywhatkit
+python-decouple
+requests
+SpeechRecognition
+Wikipedia
